@@ -1,0 +1,26 @@
+# Dependencies & vendor libraries
+vendors/
+mdb5/
+
+# Build output
+dist/
+js/
+
+# Environment & credentials
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PHP logs & cache
+*.log
+error_log
